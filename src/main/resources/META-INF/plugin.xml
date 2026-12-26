@@ -16,6 +16,8 @@
 <p><b>Scope note</b>: All SQL analysis, testing, and EXPLAIN features are offline and preview-only; the plugin never executes SQL against a live database or stores database credentials.</p>
 ]]></description>
     <change-notes><![CDATA[
+<p><b>0.1.2</b></p>
+<p>The XML preview button now opens a compact, word-wrapped SQL dialog. Copy rendered SQL directly, edit sample parameters, or expand diagnostics. SQL Lab remains available separately.</p>
 <p><b>0.1.1</b></p>
 <p>Click the green triangle beside a mapper XML statement to open its offline SQL preview in SQL Lab. The existing Java navigation icon remains available.</p>
 <p><b>0.1.0</b></p>

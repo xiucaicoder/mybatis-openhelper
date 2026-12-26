@@ -13,11 +13,11 @@ import com.intellij.psi.xml.XmlTokenType;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.mybatis.openhelper.settings.MyBatisSettingsState;
-import org.mybatis.openhelper.testing.TestParameterizedSqlIntention;
+import org.mybatis.openhelper.testing.SqlPreviewDialog;
 
 /** Keep SQL preview independent of Java navigation and the current caret. */
 public final class SqlPreviewLineMarkerProvider implements LineMarkerProvider {
-    static final String LABEL = "Preview MyBatis SQL in SQL Lab (offline)";
+    static final String LABEL = "Preview MyBatis SQL (offline, sample values)";
 
     @Override
     public @Nullable LineMarkerInfo<?> getLineMarkerInfo(@NotNull PsiElement element) {
@@ -47,7 +47,7 @@ public final class SqlPreviewLineMarkerProvider implements LineMarkerProvider {
         var document = manager.getDocument(anchor.getContainingFile());
         if (document != null) manager.commitDocument(document);
         if (isPreviewTarget(anchor)) {
-            new TestParameterizedSqlIntention().invoke(anchor.getProject(), null, anchor.getParent());
+            SqlPreviewDialog.preview((XmlTag) anchor.getParent());
         }
     }
 }

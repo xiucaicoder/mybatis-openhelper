@@ -10,9 +10,9 @@ Download the ZIP from [GitHub Releases](https://github.com/xiucaicoder/mybatis-o
 
 On supported IDEs, for 700 ms after inline XML statement rename, the plugin checks the active window for the configured single-stroke Go to Declaration shortcut so that a jump can complete while Java refactoring finishes. It does not log or transmit keystrokes. Multi-stroke shortcuts use normal IDE handling.
 
-## One-click SQL preview (0.1.1)
+## One-click SQL preview (0.1.2)
 
-In a mapper XML file, click the green triangle beside the opening line of a top-level `select`, `insert`, `update` or `delete`. SQL Lab opens the clicked statement with editable sample bindings. Adjust the values to inspect different dynamic branches. The preview never connects to a database or executes SQL. The separate mapper icon still jumps to Java.
+In a mapper XML file, click the green triangle beside the opening line of a top-level `select`, `insert`, `update` or `delete`. The dialog opens directly on the rendered SQL with sample values. Use **Copy SQL** to copy just the query, **Edit Parameters** → **Apply** to change the values, or **Details** to inspect placeholders and warnings. SQL Lab remains available via Alt+Enter. The preview never connects to a database or executes SQL. The separate mapper icon still jumps to Java.
 
 The button requires a mapper namespace, a statement ID, completed indexing and enabled gutter icons under Settings → Tools → MyBatis OpenHelper. A Java mapper is optional.
 
